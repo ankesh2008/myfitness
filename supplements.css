@@ -1,0 +1,136 @@
+/* Premium Immersive Scroll Feed for Supplements */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body.feed-body { font-family: 'Poppins', sans-serif; background: #080808; color: #f8f9fa; overflow: hidden; }
+
+/* Hide scrollbar */
+::-webkit-scrollbar { width: 0; background: transparent; }
+
+/* Navbar */
+.feed-nav {
+    position: fixed; top: 0; left: 0; width: 100%; height: 70px;
+    background: rgba(8, 8, 8, 0.6); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    display: flex; justify-content: space-between; align-items: center; padding: 0 40px;
+    z-index: 100; border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.feed-nav .logo {
+    font-size: 30px; font-weight: bold; text-decoration: none; color: #f8f9fa;
+    font-family: 'Bebas Neue', cursive; letter-spacing: 2px;
+}
+.feed-nav .logo span { color: #0ea5e9; }
+.nav-links { display: flex; gap: 20px; }
+.nav-links a {
+    text-decoration: none; color: #9ca3af; font-size: 13px; font-weight: bold;
+    text-transform: uppercase; letter-spacing: 1px; transition: 0.3s;
+}
+.nav-links a:hover, .nav-links a.active { color: #0ea5e9; }
+.nav-btn {
+    background: #0ea5e9; color: #ffffff !important; text-decoration: none;
+    font-size: 12px; font-weight: bold; padding: 8px 18px; border-radius: 20px;
+    text-transform: uppercase; transition: 0.3s;
+}
+.nav-btn:hover { background: #0284c7; transform: scale(1.05); }
+
+/* Feed Container */
+.feed-container {
+    height: 100vh; width: 100vw; overflow-y: scroll; scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+}
+
+/* Individual Slides */
+.supp-slide {
+    height: 100vh; width: 100vw; scroll-snap-align: start;
+    position: relative; background-size: cover; background-position: center;
+    display: flex; align-items: center; justify-content: center;
+}
+.supp-overlay {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(to right, rgba(0,0,0,0.95) 10%, rgba(0,0,0,0.6) 60%, rgba(0,0,0,0.3) 100%);
+}
+
+.supp-content-wrapper {
+    position: relative; z-index: 10; width: 90%; max-width: 1400px;
+    display: flex; align-items: center; justify-content: space-between; gap: 40px;
+}
+
+/* Intro Slide */
+.intro-slide .supp-content-wrapper { flex-direction: column; text-align: center; justify-content: center; height: 100%; }
+.intro-title { font-family: 'Bebas Neue', cursive; font-size: 100px; letter-spacing: 4px; line-height: 1; text-shadow: 0 10px 30px rgba(0,0,0,0.8); }
+.intro-title span { color: #0ea5e9; }
+.intro-desc { font-size: 18px; color: #d1d5db; max-width: 600px; margin: 20px auto 40px; text-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+.supp-selector { display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; }
+.supp-btn {
+    background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2); color: #fff; text-decoration: none;
+    padding: 12px 24px; border-radius: 30px; font-weight: 600; transition: all 0.3s ease;
+}
+.supp-btn:hover { background: #0ea5e9; border-color: #0ea5e9; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(14, 165, 233, 0.4); }
+
+/* Supp Info Left Side */
+.supp-info { flex: 1; max-width: 600px; }
+.supp-fs-name { font-family: 'Bebas Neue', cursive; font-size: 70px; letter-spacing: 3px; line-height: 1; margin-bottom: 15px; text-shadow: 0 5px 15px rgba(0,0,0,0.8); }
+.supp-fs-desc { font-size: 16px; color: #d1d5db; line-height: 1.6; margin-bottom: 25px; text-shadow: 0 2px 5px rgba(0,0,0,0.8); }
+
+.supp-fs-meta { display: flex; gap: 15px; margin-bottom: 30px; flex-wrap: wrap; }
+.supp-fs-meta span {
+    background: rgba(14, 165, 233, 0.15); border: 1px solid rgba(14, 165, 233, 0.3);
+    color: #38bdf8; padding: 6px 14px; border-radius: 20px; font-size: 13px; font-weight: 600;
+}
+
+/* Take Avoid Box inside Supp Info */
+.supp-eat-avoid { display: flex; gap: 20px; margin-bottom: 30px; }
+.eat-box, .avoid-box {
+    flex: 1; background: rgba(0, 0, 0, 0.5); backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 20px;
+}
+.eat-box { border-top: 3px solid #10b981; }
+.avoid-box { border-top: 3px solid #ef4444; }
+.eat-box h4 { color: #10b981; margin-bottom: 10px; font-size: 15px; text-transform: uppercase; letter-spacing: 1px; }
+.avoid-box h4 { color: #ef4444; margin-bottom: 10px; font-size: 15px; text-transform: uppercase; letter-spacing: 1px; }
+.supp-eat-avoid ul { list-style: none; padding: 0; margin: 0; }
+.supp-eat-avoid li { color: #d1d5db; font-size: 13px; margin-bottom: 8px; padding-left: 20px; position: relative; }
+.eat-box li::before { content: "✓"; position: absolute; left: 0; color: #10b981; font-weight: bold; }
+.avoid-box li::before { content: "✕"; position: absolute; left: 0; color: #ef4444; font-weight: bold; }
+
+.supp-fs-yt {
+    display: inline-flex; align-items: center; gap: 10px; background: #ef4444; color: white;
+    padding: 12px 24px; border-radius: 30px; font-weight: bold; text-decoration: none; transition: 0.3s;
+}
+.supp-fs-yt:hover { background: #dc2626; transform: scale(1.05); box-shadow: 0 10px 20px rgba(239, 68, 68, 0.4); }
+
+/* Product Card Right Side */
+.supp-products-card {
+    flex: 0 0 500px; background: rgba(10, 10, 10, 0.6); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.1); border-radius: 24px; padding: 30px;
+    height: 75vh; overflow-y: auto; box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+.supp-products-card::-webkit-scrollbar { width: 6px; }
+.supp-products-card::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); border-radius: 10px; }
+.supp-products-card::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.2); border-radius: 10px; }
+
+.supp-products-card h3 { font-family: 'Bebas Neue', cursive; font-size: 28px; letter-spacing: 2px; color: #f8f9fa; margin-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; }
+
+.prod-item { margin-bottom: 20px; background: rgba(255,255,255,0.03); border-radius: 12px; padding: 15px; border: 1px solid rgba(255,255,255,0.05); transition: background 0.3s; }
+.prod-item:hover { background: rgba(255,255,255,0.08); }
+.prod-item.danger-prod { background: rgba(239, 68, 68, 0.05); border-color: rgba(239, 68, 68, 0.2); }
+
+.prod-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+.prod-name { font-size: 16px; font-weight: bold; color: #f8f9fa; }
+.prod-buy-btn {
+    background: #10b981; color: #fff; font-size: 11px; font-weight: bold; text-decoration: none;
+    padding: 4px 12px; border-radius: 20px; text-transform: uppercase; transition: 0.3s;
+}
+.prod-buy-btn:hover { background: #059669; transform: scale(1.05); }
+
+.prod-desc { font-size: 13px; color: #9ca3af; line-height: 1.5; margin-bottom: 10px; }
+.prod-dose { display: inline-block; background: rgba(14,165,233,0.1); color: #0ea5e9; font-size: 11px; padding: 4px 8px; border-radius: 4px; font-weight: bold; }
+.danger-prod .prod-dose { background: rgba(239,68,68,0.1); color: #ef4444; }
+
+@media (max-width: 1024px) {
+    .supp-content-wrapper { flex-direction: column; margin-top: 80px; justify-content: flex-start; gap: 20px; }
+    .supp-products-card { flex: none; width: 100%; height: 40vh; }
+    .supp-info { text-align: center; }
+    .supp-eat-avoid { flex-direction: column; text-align: left; gap: 10px; }
+    .supp-fs-meta { justify-content: center; }
+}

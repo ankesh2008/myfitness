@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supplements – MaxFitness</title>
+    <link rel="stylesheet" href="supplements.css">
+    <link rel="stylesheet" href="Max Fitness(Home).css">
+</head>
+<body class="feed-body">
+
+    <!-- Scroll progress bar -->
+    <div id="progress-bar" style="position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(to right,#0ea5e9,#38bdf8);z-index:9999;transition:width 0.1s;"></div>
+
+    <!-- Section counter -->
+    <div id="supp-counter" style="position:fixed;top:50%;right:30px;transform:translateY(-50%);z-index:1000;display:flex;flex-direction:column;align-items:center;gap:8px;"></div>
+
+    <!-- Navbar -->
+    <div class="feed-nav">
+        <a href="index.html" class="logo">/ max<span>fitness</span></a>
+        <div class="nav-links">
+            <a href="exercises.html">EXERCISES</a>
+            <a href="diet.html">DIET</a>
+            <a href="workout-plans.html">PLANS</a>
+        </div>
+        <a href="supplements.html" class="nav-btn active">SUPPLEMENTS</a>
+    </div>
+
+    <div class="feed-container" id="feedContainer">
+
+        <!-- INTRO SLIDE -->
+        <div class="supp-slide intro-slide" style="background-image: url('https://images.unsplash.com/photo-1579722820308-d74e571900a9?q=80&w=1920&auto=format&fit=crop');">
+            <div class="supp-overlay"></div>
+            <div class="supp-content-wrapper">
+                <h1 class="intro-title">FUEL YOUR <span>POTENTIAL</span></h1>
+                <p class="intro-desc">Discover the science behind sports nutrition. We guide you through proven performance enhancers, natural whole-food alternatives, and dangerous synthetics you must avoid.</p>
+                <div class="supp-selector">
+                    <a href="#performance" class="supp-btn">⚡ Performance Supps</a>
+                    <a href="#natural" class="supp-btn">🌿 Natural & Foods</a>
+                    <a href="#avoid" class="supp-btn">⚠️ High Risk / Avoid</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- PERFORMANCE SLIDE -->
+        <div id="performance" class="supp-slide" style="background-image: url('https://images.unsplash.com/photo-1593095948071-474c5cc2989d?q=80&w=1920&auto=format&fit=crop');">
+            <div class="supp-overlay"></div>
+            <div class="supp-content-wrapper">
+                <div class="supp-info">
+                    <h2 class="supp-fs-name">PERFORMANCE BOOSTERS</h2>
+                    <p class="supp-fs-desc">Clinically researched supplements with proven results for strength, recovery, and muscle building. These are safe, legal, and highly effective when combined with proper training.</p>
+                    
+                    <div class="supp-fs-meta">
+                        <span>🧪 Scientifically Proven</span>
+                        <span>✅ 100% Legal</span>
+                        <span>🎯 Goal: Fast Recovery & Power</span>
+                    </div>
+
+                    <div class="supp-eat-avoid">
+                        <div class="eat-box">
+                            <h4>You Should Take</h4>
+                            <ul>
+                                <li>Whey Protein (Post-Workout)</li>
+                                <li>Creatine (Daily for ATP production)</li>
+                                <li>Pre-workout (Before intense sessions)</li>
+                                <li>Multivitamins (Fill nutritional gaps)</li>
+                            </ul>
+                        </div>
+                        <div class="avoid-box">
+                            <h4>What Not To Do</h4>
+                            <ul>
+                                <li>Relying solely on supplements (eat real food!)</li>
+                                <li>Taking pre-workout too late at night</li>
+                                <li>Skipping water intake (Creatine needs water)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.youtube.com/watch?v=11X0_bC834E" target="_blank" class="supp-fs-yt">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        Watch Supplement Guide
+                    </a>
+                </div>
+
+                <div class="supp-products-card">
+                    <h3>Recommended Products</h3>
+                    
+                    <div class="prod-item">
+                        <div class="prod-header">
+                            <div class="prod-name">Optimum Nutrition Gold Standard Whey</div>
+                            <a href="https://www.amazon.com/dp/B000QSNYGI" target="_blank" class="prod-buy-btn">Buy Now</a>
+                        </div>
+                        <div class="prod-desc">The world's best-selling whey protein. 24g of high-quality protein per scoop to build and repair muscle.</div>
+                        <div class="prod-dose">Dose: 1 Scoop Post-Workout</div>
+                    </div>
+                    
+                    <div class="prod-item">
+                        <div class="prod-header">
+                            <div class="prod-name">MuscleTech Platinum Creatine</div>
+                            <a href="https://www.amazon.com/dp/B00GL2HM7K" target="_blank" class="prod-buy-btn">Buy Now</a>
+                        </div>
+                        <div class="prod-desc">100% pure micronized creatine monohydrate. Increases strength, power, and muscle volume.</div>
+                        <div class="prod-dose">Dose: 5g Daily</div>
+                    </div>
+
+                    <div class="prod-item">
+                        <div class="prod-header">
+                            <div class="prod-name">Cellucor C4 Original Pre-Workout</div>
+                            <a href="https://www.amazon.com/dp/B00U4OZZZQ" target="_blank" class="prod-buy-btn">Buy Now</a>
+                        </div>
+                        <div class="prod-desc">Explosive energy and performance. Contains caffeine, Beta-Alanine, and Creatine Nitrate.</div>
+                        <div class="prod-dose">Dose: 1 Scoop Pre-Workout</div>
+                    </div>
+
+                    <div class="prod-item">
+                        <div class="prod-header">
+                            <div class="prod-name">KSM-66 Ashwagandha</div>
+                            <a href="https://www.amazon.com/dp/B01GZALWGO" target="_blank" class="prod-buy-btn">Buy Now</a>
+                        </div>
+                        <div class="prod-desc">Adaptogen shown to reduce cortisol, improve testosterone levels, and enhance recovery.</div>
+                        <div class="prod-dose">Dose: 300–600mg Daily</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- NATURAL SLIDE -->
+        <div id="natural" class="supp-slide" style="background-image: url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1920&auto=format&fit=crop');">
+            <div class="supp-overlay"></div>
+            <div class="supp-content-wrapper">
+                <div class="supp-info">
+                    <h2 class="supp-fs-name">NATURAL & WHOLE FOODS</h2>
+                    <p class="supp-fs-desc">Affordable, safe, and highly effective whole-food options that rival many commercial supplements. Build your nutrition from whole foods first. Supplements fill gaps — they do not replace real food.</p>
+                    
+                    <div class="supp-fs-meta">
+                        <span>🌱 100% Natural</span>
+                        <span>💰 Cost Effective</span>
+                        <span>🎯 Goal: Sustained Health</span>
+                    </div>
+
+                    <div class="supp-eat-avoid">
+                        <div class="eat-box">
+                            <h4>You Should Take</h4>
+                            <ul>
+                                <li>Whole Eggs (Gold standard protein)</li>
+                                <li>Bananas (Pre-workout energy)</li>
+                                <li>Black Coffee (Natural pre-workout)</li>
+                                <li>Turmeric + Black Pepper (Recovery)</li>
+                            </ul>
+                        </div>
+                        <div class="avoid-box">
+                            <h4>What Not To Do</h4>
+                            <ul>
+                                <li>Sugar-loaded "protein" bars</li>
+                                <li>Over-consuming caffeine (sleep is crucial)</li>
+                                <li>Ignoring micronutrients (eat veggies)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.youtube.com/watch?v=M9-X4Gk9y18" target="_blank" class="supp-fs-yt">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        Watch Natural Nutrition
+                    </a>
+                </div>
+
+                <div class="supp-products-card">
+                    <h3>Natural Alternatives</h3>
+                    
+                    <div class="prod-item">
+                        <div class="prod-header">
+                            <div class="prod-name">Free Range Eggs</div>
+                        </div>
+                        <div class="prod-desc">The gold standard protein source. Contains all essential amino acids, healthy fats, vitamins D, B12 and choline.</div>
+                        <div class="prod-dose">Dose: 3–6 whole eggs daily</div>
+                    </div>
+                    
+                    <div class="prod-item">
+                        <div class="prod-header">
+                            <div class="prod-name">Black Coffee</div>
+                        </div>
+                        <div class="prod-desc">Natural caffeine source for energy and focus. Increases metabolic rate and fat oxidation. Zero calories.</div>
+                        <div class="prod-dose">Dose: 1–2 cups pre-workout</div>
+                    </div>
+
+                    <div class="prod-item">
+                        <div class="prod-header">
+                            <div class="prod-name">Natural Peanut Butter</div>
+                        </div>
+                        <div class="prod-desc">High in healthy fats, protein, and calories. Perfect for bulking or adding to shakes. No added sugars.</div>
+                        <div class="prod-dose">Dose: 2–4 tbsp daily</div>
+                    </div>
+
+                    <div class="prod-item">
+                        <div class="prod-header">
+                            <div class="prod-name">Turmeric Extract (Curcumin)</div>
+                        </div>
+                        <div class="prod-desc">Powerful anti-inflammatory. Reduces Delayed Onset Muscle Soreness (DOMS) and joint inflammation naturally.</div>
+                        <div class="prod-dose">Dose: 1 tsp + black pepper daily</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- AVOID SLIDE -->
+        <div id="avoid" class="supp-slide" style="background-image: url('https://images.unsplash.com/photo-1624462713809-510008de64f5?q=80&w=1920&auto=format&fit=crop');">
+            <div class="supp-overlay"></div>
+            <div class="supp-content-wrapper">
+                <div class="supp-info">
+                    <h2 class="supp-fs-name">STEROIDS & SYNTHETICS</h2>
+                    <p class="supp-fs-desc">These substances carry serious short and long-term health risks. Never use without strict medical supervision. Listed for awareness — not recommendation.</p>
+                    
+                    <div class="supp-fs-meta">
+                        <span style="color:#ef4444; border-color:#ef4444;">⚠️ High Health Risk</span>
+                        <span style="color:#ef4444; border-color:#ef4444;">🚫 Illegal w/o Prescription</span>
+                        <span style="color:#ef4444; border-color:#ef4444;">⛔ Side Effects Guaranteed</span>
+                    </div>
+
+                    <div class="supp-eat-avoid">
+                        <div class="avoid-box" style="flex: 1;">
+                            <h4>Why You Should Avoid Them</h4>
+                            <ul>
+                                <li>Permanent hormonal damage</li>
+                                <li>Severe liver toxicity and heart issues</li>
+                                <li>Psychological dependency</li>
+                                <li>Fake or contaminated underground products</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.youtube.com/watch?v=T_EwKntBq1s" target="_blank" class="supp-fs-yt">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        Watch The Truth About PEDs
+                    </a>
+                </div>
+
+                <div class="supp-products-card">
+                    <h3>High Risk Substances</h3>
+                    
+                    <div class="prod-item danger-prod">
+                        <div class="prod-header">
+                            <div class="prod-name">Anabolic Steroids (AAS)</div>
+                        </div>
+                        <div class="prod-desc">Synthetic versions of testosterone. Cause liver damage, testicular shrinkage, gynecomastia, and severe hormonal disruption.</div>
+                        <div class="prod-dose">High Risk – Avoid</div>
+                    </div>
+                    
+                    <div class="prod-item danger-prod">
+                        <div class="prod-header">
+                            <div class="prod-name">Dianabol (D-Bol)</div>
+                        </div>
+                        <div class="prod-desc">Causes rapid water retention, severe liver toxicity, blood pressure spikes, and hormonal shutdown post-cycle.</div>
+                        <div class="prod-dose">High Risk – Avoid</div>
+                    </div>
+
+                    <div class="prod-item danger-prod">
+                        <div class="prod-header">
+                            <div class="prod-name">SARMs</div>
+                        </div>
+                        <div class="prod-desc">Marketed as "safer" alternatives. Still suppress natural testosterone, have little long-term safety data, and are not approved for human consumption.</div>
+                        <div class="prod-dose">Unproven – Avoid</div>
+                    </div>
+
+                    <div class="prod-item danger-prod">
+                        <div class="prod-header">
+                            <div class="prod-name">Unregulated "Fat Burners"</div>
+                        </div>
+                        <div class="prod-desc">Many contain hidden stimulants or banned substances. Several have caused heart attacks. Stick to a caloric deficit instead.</div>
+                        <div class="prod-dose">Check Labels – High Risk</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        var container = document.getElementById('feedContainer');
+        var sections = container.querySelectorAll('.supp-slide');
+        var progressBar = document.getElementById('progress-bar');
+        var counterEl = document.getElementById('supp-counter');
+
+        // Nav click handler for smooth scrolling to sections
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                var targetId = this.getAttribute('href').substring(1);
+                var targetElement = document.getElementById(targetId);
+                if(targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Build dot indicators in the side counter
+        sections.forEach(function(sec, i) {
+            var dot = document.createElement('div');
+            dot.style.cssText = 'width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.3);transition:all 0.3s;cursor:pointer;';
+            dot.addEventListener('click', function() {
+                sec.scrollIntoView({ behavior: 'smooth' });
+            });
+            counterEl.appendChild(dot);
+        });
+
+        var dots = counterEl.querySelectorAll('div');
+
+        // Intersection Observer for entrance animations and counter
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    var idx = Array.from(sections).indexOf(entry.target);
+
+                    // Highlight active dot
+                    dots.forEach(function(d) { d.style.background = 'rgba(255,255,255,0.3)'; d.style.width = '6px'; d.style.height = '6px'; });
+                    if (dots[idx]) { dots[idx].style.background = '#0ea5e9'; dots[idx].style.width = '8px'; dots[idx].style.height = '8px'; }
+
+                    // Stagger animate content children
+                    var info = entry.target.querySelector('.supp-info');
+                    var suppCard = entry.target.querySelector('.supp-products-card');
+                    var intro = entry.target.querySelector('.intro-title');
+                    
+                    if (info) {
+                        Array.from(info.children).forEach(function(child, ci) {
+                            child.style.opacity = '0';
+                            child.style.transform = 'translateY(40px)';
+                            child.style.transition = 'opacity 0.7s ease ' + (ci * 0.15) + 's, transform 0.7s ease ' + (ci * 0.15) + 's';
+                            setTimeout(function() {
+                                child.style.opacity = '1';
+                                child.style.transform = 'translateY(0)';
+                            }, 50);
+                        });
+                    }
+                    if (suppCard) {
+                        suppCard.style.opacity = '0';
+                        suppCard.style.transform = 'translateY(40px)';
+                        suppCard.style.transition = 'opacity 0.7s ease 0.4s, transform 0.7s ease 0.4s';
+                        setTimeout(function() {
+                            suppCard.style.opacity = '1';
+                            suppCard.style.transform = 'translateY(0)';
+                        }, 50);
+                    }
+                    if (intro) {
+                        var wrapper = entry.target.querySelector('.supp-content-wrapper');
+                        Array.from(wrapper.children).forEach(function(child, ci) {
+                            child.style.opacity = '0';
+                            child.style.transform = 'translateY(40px)';
+                            child.style.transition = 'opacity 0.7s ease ' + (ci * 0.15) + 's, transform 0.7s ease ' + (ci * 0.15) + 's';
+                            setTimeout(function() {
+                                child.style.opacity = '1';
+                                child.style.transform = 'translateY(0)';
+                            }, 50);
+                        });
+                    }
+                }
+            });
+        }, { root: container, threshold: 0.5 });
+
+        sections.forEach(function(sec) { observer.observe(sec); });
+
+        // Scroll progress bar
+        container.addEventListener('scroll', function() {
+            var scrollTop = container.scrollTop;
+            var scrollHeight = container.scrollHeight - container.clientHeight;
+            var progress = (scrollTop / scrollHeight) * 100;
+            progressBar.style.width = progress + '%';
+        });
+    </script>
+</body>
+</html>

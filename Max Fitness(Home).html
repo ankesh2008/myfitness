@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MaxFitness – Your Complete Fitness Guide</title>
+    <link rel="stylesheet" href="Max Fitness(Home).css">
+</head>
+<body>
+
+    
+    <div class="app-container">
+        <!-- Background Image -->
+        <img class="bg-media" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1470&auto=format&fit=crop" alt="Workout Background">
+        
+        <!-- Navbar -->
+        <div class="nav animate-fade-in" style="animation-delay: 0.1s;">
+            <a href="index.html" class="logo" style="text-decoration:none;">/ max<span>fitness</span></a>
+            <div class="nav-links">
+                <a href="exercises.html" style="text-decoration:none;">EXERCISES</a>
+                <a href="diet.html" style="text-decoration:none;">DIET</a>
+                <a href="supplements.html" style="text-decoration:none;">SUPPLEMENTS</a>
+            </div>
+            <a href="workout-plans.html" class="nav-btn" style="text-decoration:none;">PLANS</a>
+            <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="Toggle Light/Dark Mode">
+                <span id="themeIcon">☀️</span>
+            </button>
+            <!-- Auth Button -->
+            <div class="auth-nav-wrap" id="authNavWrap">
+                <button class="auth-nav-btn" id="authNavBtn" onclick="openAuthModal()">LOG IN</button>
+            </div>
+        </div>
+
+        <!-- Ambient Glows -->
+        <div class="ambient-glow glow-1"></div>
+        <div class="ambient-glow glow-2"></div>
+        <div class="ambient-glow glow-3"></div>
+
+        <!-- Massive Typography -->
+        <div class="hero-text">
+            <div class="line1 animate-slide-up" style="animation-delay: 0.3s;">
+                <span>unleash</span>
+                <span class="slash">/ your</span>
+            </div>
+            <div class="line2 animate-slide-up" style="animation-delay: 0.5s;">potential</div>
+            <a href="workout-plans.html" class="hero-cta animate-fade-in" style="animation-delay: 0.7s;">START YOUR JOURNEY</a>
+        </div>
+
+        <!-- Right Social Section -->
+        <div class="social-section animate-fade-in" style="animation-delay: 0.8s;">
+            <div class="social-text">TRAIN WITH</div>
+            <div class="avatars">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=100&auto=format&fit=crop" alt="Friend 1">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=100&auto=format&fit=crop" alt="Friend 2">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=100&auto=format&fit=crop" alt="Friend 3">
+            </div>
+            <div class="social-text" style="color: #0ea5e9;">FRIENDS</div>
+        </div>
+        <div class="social-desc animate-fade-in" style="animation-delay: 1.0s;">
+            Training with friends boosts motivation and ensures you never miss a workout.
+        </div>
+    </div>
+
+    
+    <!-- HOW IT WORKS (1-2-3) -->
+    <div class="steps-section scroll-reveal">
+        <div class="sec-head">
+            <h2>Hit your health goals in 1-2-3</h2>
+            <p>We make it easy to start and impossible to quit.</p>
+        </div>
+        <div class="steps-container">
+            <div class="step-card">
+                <div class="step-num">1</div>
+                <h3>Find Your Plan</h3>
+                <p>Browse over 30+ exercises and complete workout programs tailored for your goals.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">2</div>
+                <h3>Dial In Your Diet</h3>
+                <p>Choose from vegetarian or non-veg macro plans to fuel your recovery and growth.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-num">3</div>
+                <h3>Crush Your Goals</h3>
+                <p>Stay consistent, follow the science-backed advice, and reach your ultimate potential.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOUNDER & INFO -->
+    <div class="founder-section scroll-reveal">
+        <div class="founder-wrap">
+            <div class="founder-content">
+                <div class="sec-tag">Our Mission</div>
+                <h2>Built for real results, not subscriptions.</h2>
+                <p>I started MaxFitness because I was tired of seeing people blocked by paywalls to get basic, science-backed fitness knowledge. My goal is simple: to provide a totally free, comprehensive platform that gives you everything you need to build your dream physique.</p>
+                <p class="founder-sign">— Shourya, Founder of MaxFitness</p>
+            </div>
+            <div class="founder-img">
+                <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=800&auto=format&fit=crop" alt="Founder">
+            </div>
+        </div>
+    </div>
+
+    <!-- SUCCESS STORIES -->
+    <div class="success-section scroll-reveal">
+        <div class="sec-head">
+            <h2>Nutrition tracking works, here's the proof</h2>
+            <p>See how MaxFitness has transformed our users.</p>
+        </div>
+        <div class="success-grid">
+            <div class="success-card">
+                <p>"MaxFitness helped me gain muscle, get a 6-pack, and finally understand my macros without paying for a coach."</p>
+                <h4>— Alex M.</h4>
+            </div>
+            <div class="success-card">
+                <p>"I was lost in the gym until I found the Push/Pull/Legs split here. The video tutorials changed everything."</p>
+                <h4>— David S.</h4>
+            </div>
+            <div class="success-card">
+                <p>"The vegetarian bulking diet plan was exactly what I needed. It's rare to find such detailed plans for free."</p>
+                <h4>— Rohan K.</h4>
+            </div>
+        </div>
+    </div>
+
+    <!-- BMI CALCULATOR -->
+    <div class="bmi-section scroll-reveal" id="bmiSection">
+        <div class="bmi-bg-image">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1920&auto=format&fit=crop" alt="Fitness Background">
+            <div class="bmi-overlay"></div>
+        </div>
+        <div class="bmi-inner">
+            <!-- Left: Info side -->
+            <div class="bmi-left">
+                <div class="sec-tag">Body Mass Index</div>
+                <h2 class="bmi-title">Know Your<br><span>Body Score</span></h2>
+                <p class="bmi-desc">Your BMI is a quick snapshot of your health. Enter your stats and we'll instantly tell you where you stand and exactly what to do next.</p>
+                <div class="bmi-scale">
+                    <div class="bmi-scale-bar">
+                        <div class="bmi-scale-seg seg-under">Underweight<br><span>&lt;18.5</span></div>
+                        <div class="bmi-scale-seg seg-normal">Normal<br><span>18.5–24.9</span></div>
+                        <div class="bmi-scale-seg seg-over">Overweight<br><span>25–29.9</span></div>
+                        <div class="bmi-scale-seg seg-obese">Obese<br><span>≥30</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Calculator card -->
+            <div class="bmi-card">
+                <h3>Calculate Your BMI</h3>
+                <div class="bmi-inputs">
+                    <div class="bmi-field">
+                        <label for="bmi-weight">Weight</label>
+                        <div class="bmi-input-wrap">
+                            <input type="number" id="bmi-weight" placeholder="70" min="1" max="300">
+                            <span class="bmi-unit">kg</span>
+                        </div>
+                    </div>
+                    <div class="bmi-field">
+                        <label for="bmi-height">Height</label>
+                        <div class="bmi-input-wrap">
+                            <input type="number" id="bmi-height" placeholder="175" min="1" max="300">
+                            <span class="bmi-unit">cm</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="bmi-calc-btn" onclick="calculateBMI()">CALCULATE BMI</button>
+
+                <!-- Result (hidden by default) -->
+                <div class="bmi-result" id="bmiResult" style="display:none;">
+                    <div class="bmi-score-wrap">
+                        <div class="bmi-score-ring" id="bmiRing">
+                            <svg viewBox="0 0 120 120" class="bmi-ring-svg">
+                                <circle cx="60" cy="60" r="50" class="ring-bg"/>
+                                <circle cx="60" cy="60" r="50" class="ring-fill" id="ringFill"/>
+                            </svg>
+                            <div class="bmi-number-inside">
+                                <span id="bmiNumber">--</span>
+                                <small>BMI</small>
+                            </div>
+                        </div>
+                        <div class="bmi-category-wrap">
+                            <div class="bmi-category-label" id="bmiCategory">—</div>
+                            <div class="bmi-category-desc" id="bmiCategoryDesc">Enter your details to get your result.</div>
+                        </div>
+                    </div>
+                    <div class="bmi-suggestions" id="bmiSuggestions"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CALORIE CALCULATOR -->
+    <div class="cal-section scroll-reveal">
+        <div class="cal-bg">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1920&auto=format&fit=crop" alt="Nutrition Background">
+            <div class="cal-overlay"></div>
+        </div>
+        <div class="cal-inner">
+
+            <!-- Left: Form -->
+            <div class="cal-form-wrap">
+                <div class="sec-tag">TDEE Calculator</div>
+                <h2 class="cal-title">Find Your Daily <span>Calorie</span> Goal</h2>
+                <p class="cal-desc">We use the Mifflin-St Jeor equation — the most accurate formula used by dietitians — to calculate your exact maintenance, bulk, and cut targets.</p>
+
+                <div class="cal-form">
+                    <div class="cal-row">
+                        <div class="cal-field">
+                            <label>Age</label>
+                            <div class="cal-input-wrap">
+                                <input type="number" id="cal-age" placeholder="25" min="10" max="100">
+                                <span class="cal-unit">yrs</span>
+                            </div>
+                        </div>
+                        <div class="cal-field">
+                            <label>Weight</label>
+                            <div class="cal-input-wrap">
+                                <input type="number" id="cal-weight" placeholder="70" min="1" max="300">
+                                <span class="cal-unit">kg</span>
+                            </div>
+                        </div>
+                        <div class="cal-field">
+                            <label>Height</label>
+                            <div class="cal-input-wrap">
+                                <input type="number" id="cal-height" placeholder="175" min="50" max="300">
+                                <span class="cal-unit">cm</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cal-row">
+                        <div class="cal-field">
+                            <label>Gender</label>
+                            <div class="cal-toggle-wrap" id="genderToggle">
+                                <button class="cal-toggle active" data-value="male" onclick="setGender(this)">♂ Male</button>
+                                <button class="cal-toggle" data-value="female" onclick="setGender(this)">♀ Female</button>
+                            </div>
+                        </div>
+                        <div class="cal-field" style="flex:2;">
+                            <label>Activity Level</label>
+                            <select id="cal-activity" class="cal-select">
+                                <option value="1.2">Sedentary (desk job, no exercise)</option>
+                                <option value="1.375">Lightly Active (1–3 days/week)</option>
+                                <option value="1.55" selected>Moderately Active (3–5 days/week)</option>
+                                <option value="1.725">Very Active (6–7 days/week)</option>
+                                <option value="1.9">Athlete (2× per day training)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <button class="cal-calc-btn" onclick="calculateCalories()">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                        CALCULATE MY CALORIES
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right: Results -->
+            <div class="cal-results-wrap" id="calResults" style="opacity:0; transform:translateX(30px); transition: all 0.6s ease;">
+                <div class="cal-macro-note" id="calMacroNote"></div>
+                <div class="cal-cards" id="calCards"></div>
+                <div class="cal-macros" id="calMacros"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WATER INTAKE TRACKER -->
+    <div class="water-section scroll-reveal">
+        <div class="water-inner">
+            <div class="water-left">
+                <div class="sec-tag">Daily Hydration</div>
+                <h2 class="water-title">Track Your <span>Water</span> Intake</h2>
+                <p class="water-desc">Staying hydrated is the simplest performance hack. Aim for 8 glasses (2L) every day. Your progress saves automatically.</p>
+                <div class="water-goal-info">
+                    <div class="water-stat" id="waterCount">0</div>
+                    <div class="water-stat-label">/ 8 glasses today</div>
+                </div>
+                <div class="water-progress-bar">
+                    <div class="water-progress-fill" id="waterProgressFill" style="width:0%"></div>
+                </div>
+                <div class="water-progress-text" id="waterProgressText">0% of daily goal</div>
+                <div class="water-actions">
+                    <button class="water-add-btn" onclick="addWater()">+ Add Glass (250ml)</button>
+                    <button class="water-reset-btn" onclick="resetWater()">↺ Reset</button>
+                </div>
+            </div>
+            <div class="water-right">
+                <div class="water-glasses" id="waterGlasses"></div>
+                <div class="water-tip" id="waterTip">💧 Start your day with a glass of water!</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WORKOUT CHECKLIST -->
+    <div class="checklist-section scroll-reveal">
+        <div class="checklist-inner">
+            <div class="checklist-header">
+                <div>
+                    <div class="sec-tag">Today's Training</div>
+                    <h2 class="checklist-title">Workout <span>Checklist</span></h2>
+                    <p class="checklist-desc">Check off each exercise as you complete it. Progress saves to your browser automatically.</p>
+                </div>
+                <div class="checklist-header-right">
+                    <div class="checklist-progress-ring">
+                        <svg viewBox="0 0 80 80">
+                            <circle cx="40" cy="40" r="32" class="cr-bg"/>
+                            <circle cx="40" cy="40" r="32" class="cr-fill" id="checkRingFill"/>
+                        </svg>
+                        <div class="cr-text" id="checkRingText">0%</div>
+                    </div>
+                    <button class="checklist-reset-btn" onclick="resetChecklist()">Reset Day</button>
+                </div>
+            </div>
+            <div class="checklist-grid" id="checklistGrid"></div>
+        </div>
+    </div>
+
+    <!-- APP & SOCIALS -->
+    <div class="app-section scroll-reveal">
+        <div class="app-wrap">
+            <h2>Take MaxFitness Anywhere</h2>
+            <p>Access your workouts, check your diet, and learn on the go.</p>
+            <div class="app-badges">
+                <div class="mock-badge" style="display: flex; align-items: center; gap: 12px;">
+                    <svg viewBox="0 0 384 512" width="28" height="28" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+                    <div>Available on<br><strong>App Store</strong></div>
+                </div>
+                <div class="mock-badge" style="display: flex; align-items: center; gap: 12px;">
+                    <svg viewBox="0 0 512 512" width="28" height="28" fill="currentColor"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
+                    <div>Get it on<br><strong>Google Play</strong></div>
+                </div>
+            </div>
+            <div class="social-links-large">
+                <a href="#" style="display: flex; align-items: center; gap: 6px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg> Instagram</a>
+                <a href="#" style="display: flex; align-items: center; gap: 6px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg> YouTube</a>
+                <a href="#" style="display: flex; align-items: center; gap: 6px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.73 16h5L9 4H4z"></path></svg> X</a>
+                <a href="#" style="display: flex; align-items: center; gap: 6px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg> TikTok</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CORPORATE FOOTER -->
+    <footer class="corp-footer">
+        <div class="footer-grid">
+            <div class="footer-col brand-col">
+                <div class="logo">/ max<span>fitness</span></div>
+                <p>Nutrition tracking and workouts for real life. 100% free forever.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Resources</h3>
+                <a href="workout-plans.html">Premium Plans</a>
+                <a href="exercises.html">Exercise DB</a>
+                <a href="diet.html">Diet Guides</a>
+                <a href="supplements.html">Supplements</a>
+            </div>
+            <div class="footer-col">
+                <h3>Company</h3>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Press</a>
+                <a href="#">App Info</a>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <a href="#">Contact Us</a>
+                <a href="#">Community</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MaxFitness. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- AUTH MODAL -->
+    <div class="auth-backdrop" id="authBackdrop" onclick="closeAuthModal(event)">
+        <div class="auth-modal" id="authModal">
+            <button class="auth-close" onclick="closeAuthModal(null)">✕</button>
+
+            <div class="auth-logo">/ max<span>fitness</span></div>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="tabLogin" onclick="switchTab('login')">LOG IN</button>
+                <button class="auth-tab" id="tabSignup" onclick="switchTab('signup')">SIGN UP</button>
+            </div>
+
+            <!-- LOGIN FORM -->
+            <form class="auth-form" id="loginForm" onsubmit="handleLogin(event)">
+                <div class="auth-field">
+                    <label>Email</label>
+                    <input type="email" id="loginEmail" placeholder="you@example.com" required>
+                </div>
+                <div class="auth-field">
+                    <label>Password</label>
+                    <div class="auth-pass-wrap">
+                        <input type="password" id="loginPassword" placeholder="••••••••" required>
+                        <button type="button" class="auth-eye" onclick="togglePass('loginPassword', this)">👁</button>
+                    </div>
+                </div>
+                <div class="auth-error" id="loginError"></div>
+                <button type="submit" class="auth-submit-btn">LOG IN →</button>
+                <p class="auth-switch-text">Don't have an account? <span onclick="switchTab('signup')">Sign up free</span></p>
+            </form>
+
+            <!-- SIGNUP FORM -->
+            <form class="auth-form" id="signupForm" style="display:none;" onsubmit="handleSignup(event)">
+                <div class="auth-field">
+                    <label>Full Name</label>
+                    <input type="text" id="signupName" placeholder="Your Name" required>
+                </div>
+                <div class="auth-field">
+                    <label>Email</label>
+                    <input type="email" id="signupEmail" placeholder="you@example.com" required>
+                </div>
+                <div class="auth-field">
+                    <label>Password</label>
+                    <div class="auth-pass-wrap">
+                        <input type="password" id="signupPassword" placeholder="Min 6 characters" required minlength="6">
+                        <button type="button" class="auth-eye" onclick="togglePass('signupPassword', this)">👁</button>
+                    </div>
+                </div>
+                <div class="auth-error" id="signupError"></div>
+                <button type="submit" class="auth-submit-btn">CREATE ACCOUNT →</button>
+                <p class="auth-switch-text">Already have an account? <span onclick="switchTab('login')">Log in</span></p>
+            </form>
+
+            <!-- LOGGED IN VIEW -->
+            <div class="auth-user-view" id="userView" style="display:none;">
+                <div class="auth-avatar" id="authAvatar"></div>
+                <div class="auth-welcome" id="authWelcome">Welcome back!</div>
+                <div class="auth-user-email" id="authUserEmail"></div>
+                <div class="auth-user-stats">
+                    <div class="auth-stat-item"><span id="statJoined">—</span><small>Member Since</small></div>
+                    <div class="auth-stat-item"><span>Free</span><small>Plan</small></div>
+                </div>
+                <button class="auth-logout-btn" onclick="handleLogout()">LOG OUT</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="home.js"></script>
+
+</body>
+</html>

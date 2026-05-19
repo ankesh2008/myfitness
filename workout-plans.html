@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Plans – MaxFitness</title>
+    <link rel="stylesheet" href="workout-plans.css">
+    <link rel="stylesheet" href="Max Fitness(Home).css">
+</head>
+<body class="feed-body">
+
+    <!-- Scroll progress bar -->
+    <div id="progress-bar" style="position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(to right,#0ea5e9,#38bdf8);z-index:9999;transition:width 0.1s;"></div>
+
+    <!-- Section counter -->
+    <div id="plan-counter" style="position:fixed;top:50%;right:30px;transform:translateY(-50%);z-index:1000;display:flex;flex-direction:column;align-items:center;gap:8px;"></div>
+
+    <!-- Navbar -->
+    <div class="feed-nav">
+        <a href="index.html" class="logo">/ max<span>fitness</span></a>
+        <div class="nav-links">
+            <a href="exercises.html">EXERCISES</a>
+            <a href="diet.html">DIET</a>
+            <a href="supplements.html">SUPPLEMENTS</a>
+        </div>
+        <a href="workout-plans.html" class="nav-btn active">PLANS</a>
+    </div>
+
+    <div class="feed-container" id="feedContainer">
+
+        <!-- INTRO SLIDE -->
+        <div class="plan-slide intro-slide" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1920&auto=format&fit=crop');">
+            <div class="plan-overlay"></div>
+            <div class="plan-content-wrapper">
+                <h1 class="intro-title">BUILD YOUR <span>LEGACY</span></h1>
+                <p class="intro-desc">Choose a structured program tailored to your goals. Whether you want to build mass, get shredded, or just start out, we have the blueprint.</p>
+                <div class="plan-selector">
+                    <a href="#beginner" class="plan-btn">🔰 Beginner (3 Days)</a>
+                    <a href="#ppl" class="plan-btn">🔥 Push Pull Legs (6 Days)</a>
+                    <a href="#fullbody" class="plan-btn">💡 Full Body (4 Days)</a>
+                    <a href="#arnold" class="plan-btn">⭐ Arnold Split (6 Days)</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- BEGINNER SLIDE -->
+        <div id="beginner" class="plan-slide" style="background-image: url('https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=1920&auto=format&fit=crop');">
+            <div class="plan-overlay"></div>
+            <div class="plan-content-wrapper">
+                <div class="plan-info">
+                    <h2 class="plan-fs-name">BEGINNER FOUNDATION</h2>
+                    <p class="plan-fs-desc">Perfect for anyone with 0–6 months of training experience. 3 days per week, full body each session. Focuses on learning proper form and building a foundation of strength.</p>
+                    
+                    <div class="plan-fs-meta">
+                        <span>🗓 3 Days / Week</span>
+                        <span>⏱ 45–60 mins</span>
+                        <span>🎯 Goal: Foundation</span>
+                    </div>
+
+                    <div class="body-type-box">
+                        <div class="body-type-icon">🏃‍♂️</div>
+                        <div class="body-type-text">
+                            <h4>Body Built: Lean & Fit</h4>
+                            <p>Builds a solid athletic foundation, increases general fitness, and prepares muscles for harder programs.</p>
+                        </div>
+                    </div>
+
+                    <div class="plan-eat-avoid">
+                        <div class="eat-box">
+                            <h4>Diet Synergy (Eat)</h4>
+                            <ul>
+                                <li>Maintenance calories or slight surplus</li>
+                                <li>High protein to build new tissue</li>
+                                <li>Carbs around workouts</li>
+                            </ul>
+                        </div>
+                        <div class="avoid-box">
+                            <h4>Diet Synergy (Avoid)</h4>
+                            <ul>
+                                <li>Extreme calorie deficits</li>
+                                <li>Fad diets (keto, juice cleanses)</li>
+                                <li>Skipping post-workout meals</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.youtube.com/watch?v=U0bhE67HuDY" target="_blank" class="plan-fs-yt">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        Watch Beginner Guide
+                    </a>
+                </div>
+
+                <div class="plan-schedule-card">
+                    <h3>Weekly Schedule</h3>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Monday</div>
+                        <div class="day-name">Full Body A</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Squat 3x8</span>
+                            <span class="ex-badge">Bench Press 3x8</span>
+                            <span class="ex-badge">Barbell Row 3x8</span>
+                            <span class="ex-badge">OHP 3x8</span>
+                            <span class="ex-badge">Plank 3x30s</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item rest-day">
+                        <div class="day-time">Tuesday</div>
+                        <div class="day-name">Rest Day</div>
+                        <div class="day-desc">Light walking or stretching only. Recovery is when muscles grow.</div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Wednesday</div>
+                        <div class="day-name">Full Body B</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Deadlift 3x5</span>
+                            <span class="ex-badge">Incline Bench 3x8</span>
+                            <span class="ex-badge">Lat Pulldown 3x10</span>
+                            <span class="ex-badge">Dumbbell Curls 3x10</span>
+                            <span class="ex-badge">Tricep Pushdown 3x10</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item rest-day">
+                        <div class="day-time">Thursday</div>
+                        <div class="day-name">Rest Day</div>
+                        <div class="day-desc">Take the day off and focus on nutrition.</div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Friday</div>
+                        <div class="day-name">Full Body C</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Leg Press 3x10</span>
+                            <span class="ex-badge">Push-Ups 3x15</span>
+                            <span class="ex-badge">Dumbbell Row 3x10</span>
+                            <span class="ex-badge">Lateral Raise 3x12</span>
+                            <span class="ex-badge">Crunches 3x20</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item rest-day">
+                        <div class="day-time">Weekend</div>
+                        <div class="day-name">Rest Days</div>
+                        <div class="day-desc">Full recovery for the next week.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PPL SLIDE -->
+        <div id="ppl" class="plan-slide" style="background-image: url('https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=1920&auto=format&fit=crop');">
+            <div class="plan-overlay"></div>
+            <div class="plan-content-wrapper">
+                <div class="plan-info">
+                    <h2 class="plan-fs-name">PUSH PULL LEGS</h2>
+                    <p class="plan-fs-desc">The ultimate 6-day split. Push (Chest/Shoulders/Triceps), Pull (Back/Biceps), Legs. Trains every muscle group twice a week for maximum hypertrophy.</p>
+                    
+                    <div class="plan-fs-meta">
+                        <span>🗓 6 Days / Week</span>
+                        <span>⏱ 60–75 mins</span>
+                        <span>🎯 Goal: Mass & Aesthetics</span>
+                    </div>
+
+                    <div class="body-type-box">
+                        <div class="body-type-icon">🦍</div>
+                        <div class="body-type-text">
+                            <h4>Body Built: Aesthetic & Muscular</h4>
+                            <p>Builds a classic v-taper, wide shoulders, thick chest, and proportional legs.</p>
+                        </div>
+                    </div>
+
+                    <div class="plan-eat-avoid">
+                        <div class="eat-box">
+                            <h4>Diet Synergy (Eat)</h4>
+                            <ul>
+                                <li>High calories (Bulking Diet)</li>
+                                <li>High carbs for energy</li>
+                                <li>Frequent protein intake</li>
+                            </ul>
+                        </div>
+                        <div class="avoid-box">
+                            <h4>Diet Synergy (Avoid)</h4>
+                            <ul>
+                                <li>Low-carb diets (will kill energy)</li>
+                                <li>Skipping meals</li>
+                                <li>Inadequate water intake</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.youtube.com/watch?v=yRmJTebIGqw" target="_blank" class="plan-fs-yt">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        Watch PPL Guide
+                    </a>
+                </div>
+
+                <div class="plan-schedule-card">
+                    <h3>Weekly Schedule</h3>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Monday</div>
+                        <div class="day-name">Push (Heavy)</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Bench Press 4x5</span>
+                            <span class="ex-badge">Overhead Press 4x6</span>
+                            <span class="ex-badge">Incline DB Press 3x8</span>
+                            <span class="ex-badge">Lateral Raises 4x12</span>
+                            <span class="ex-badge">Tricep Pushdown 3x12</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Tuesday</div>
+                        <div class="day-name">Pull (Heavy)</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Deadlift 4x4</span>
+                            <span class="ex-badge">Pull-Ups 4x6</span>
+                            <span class="ex-badge">Barbell Row 4x6</span>
+                            <span class="ex-badge">Barbell Curl 4x8</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Wednesday</div>
+                        <div class="day-name">Legs (Heavy)</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Squat 4x5</span>
+                            <span class="ex-badge">RDL 3x8</span>
+                            <span class="ex-badge">Leg Press 3x10</span>
+                            <span class="ex-badge">Calf Raises 4x15</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Thursday</div>
+                        <div class="day-name">Push (Volume)</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Incline Bench 4x8</span>
+                            <span class="ex-badge">DB OHP 4x10</span>
+                            <span class="ex-badge">Cable Fly 3x15</span>
+                            <span class="ex-badge">Tricep Dips 3x12</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Friday</div>
+                        <div class="day-name">Pull (Volume)</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Weighted Pull-Ups 4x8</span>
+                            <span class="ex-badge">Seated Row 4x10</span>
+                            <span class="ex-badge">T-Bar Row 3x10</span>
+                            <span class="ex-badge">Hammer Curl 3x12</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Saturday</div>
+                        <div class="day-name">Legs (Volume)</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Front Squat 4x8</span>
+                            <span class="ex-badge">Lunges 3x12</span>
+                            <span class="ex-badge">Leg Extension 3x15</span>
+                            <span class="ex-badge">Seated Calf 4x20</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item rest-day">
+                        <div class="day-time">Sunday</div>
+                        <div class="day-name">Rest Day</div>
+                        <div class="day-desc">Active recovery or complete rest.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FULL BODY SLIDE -->
+        <div id="fullbody" class="plan-slide" style="background-image: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=1920&auto=format&fit=crop');">
+            <div class="plan-overlay"></div>
+            <div class="plan-content-wrapper">
+                <div class="plan-info">
+                    <h2 class="plan-fs-name">4-DAY UPPER/LOWER</h2>
+                    <p class="plan-fs-desc">A 4-day upper/lower split. Great for intermediate lifters who want frequent stimulus without the recovery demands of 6-day training.</p>
+                    
+                    <div class="plan-fs-meta">
+                        <span>🗓 4 Days / Week</span>
+                        <span>⏱ 55–70 mins</span>
+                        <span>🎯 Goal: Strength & Size</span>
+                    </div>
+
+                    <div class="body-type-box">
+                        <div class="body-type-icon">🛡️</div>
+                        <div class="body-type-text">
+                            <h4>Body Built: Dense & Strong</h4>
+                            <p>Builds a thick, powerful physique with high functional strength across all major lifts.</p>
+                        </div>
+                    </div>
+
+                    <div class="plan-eat-avoid">
+                        <div class="eat-box">
+                            <h4>Diet Synergy (Eat)</h4>
+                            <ul>
+                                <li>Moderate caloric surplus</li>
+                                <li>High protein, moderate fats</li>
+                                <li>Pre-workout carbohydrates</li>
+                            </ul>
+                        </div>
+                        <div class="avoid-box">
+                            <h4>Diet Synergy (Avoid)</h4>
+                            <ul>
+                                <li>Heavy meals right before training</li>
+                                <li>Excessive junk food</li>
+                                <li>Inconsistent sleep patterns</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.youtube.com/watch?v=U0bhE67HuDY" target="_blank" class="plan-fs-yt">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        Watch Program Guide
+                    </a>
+                </div>
+
+                <div class="plan-schedule-card">
+                    <h3>Weekly Schedule</h3>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Monday</div>
+                        <div class="day-name">Upper Body (Strength)</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Bench Press 4x5</span>
+                            <span class="ex-badge">Barbell Row 4x5</span>
+                            <span class="ex-badge">Overhead Press 4x5</span>
+                            <span class="ex-badge">Pull-Ups 3x8</span>
+                            <span class="ex-badge">Barbell Curl 3x8</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Tuesday</div>
+                        <div class="day-name">Lower Body (Strength)</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Barbell Squat 4x5</span>
+                            <span class="ex-badge">Deadlift 3x4</span>
+                            <span class="ex-badge">Leg Press 3x8</span>
+                            <span class="ex-badge">Calf Raises 4x15</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item rest-day">
+                        <div class="day-time">Wednesday</div>
+                        <div class="day-name">Rest Day</div>
+                        <div class="day-desc">Active recovery.</div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Thursday</div>
+                        <div class="day-name">Upper Body (Volume)</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Incline Bench 3x10</span>
+                            <span class="ex-badge">Lat Pulldown 3x12</span>
+                            <span class="ex-badge">DB OHP 3x10</span>
+                            <span class="ex-badge">Lateral Raises 4x15</span>
+                            <span class="ex-badge">Tricep Pushdown 3x12</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Friday</div>
+                        <div class="day-name">Lower Body (Volume)</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">RDL 4x8</span>
+                            <span class="ex-badge">Lunges 3x12</span>
+                            <span class="ex-badge">Leg Extension 3x15</span>
+                            <span class="ex-badge">Plank 3x45s</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item rest-day">
+                        <div class="day-time">Weekend</div>
+                        <div class="day-name">Rest Days</div>
+                        <div class="day-desc">Full recovery for the next week.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ARNOLD SLIDE -->
+        <div id="arnold" class="plan-slide" style="background-image: url('https://images.unsplash.com/photo-1526506114642-9721798e94a1?q=80&w=1920&auto=format&fit=crop');">
+            <div class="plan-overlay"></div>
+            <div class="plan-content-wrapper">
+                <div class="plan-info">
+                    <h2 class="plan-fs-name">THE ARNOLD SPLIT</h2>
+                    <p class="plan-fs-desc">The legendary program popularised by Arnold Schwarzenegger. Chest+Back, Shoulders+Arms, Legs. High volume for advanced lifters seeking massive size.</p>
+                    
+                    <div class="plan-fs-meta">
+                        <span>🗓 6 Days / Week</span>
+                        <span>⏱ 75–90 mins</span>
+                        <span>🎯 Goal: Maximum Mass</span>
+                    </div>
+
+                    <div class="body-type-box">
+                        <div class="body-type-icon">🏔️</div>
+                        <div class="body-type-text">
+                            <h4>Body Built: Massive Bodybuilder</h4>
+                            <p>Focuses on maximum hypertrophy, creating huge arms, a massive chest, and thick legs.</p>
+                        </div>
+                    </div>
+
+                    <div class="plan-eat-avoid">
+                        <div class="eat-box">
+                            <h4>Diet Synergy (Eat)</h4>
+                            <ul>
+                                <li>Aggressive caloric surplus</li>
+                                <li>High protein (1.2g/lb bodyweight)</li>
+                                <li>Massive post-workout meals</li>
+                            </ul>
+                        </div>
+                        <div class="avoid-box">
+                            <h4>Diet Synergy (Avoid)</h4>
+                            <ul>
+                                <li>Calorie deficits</li>
+                                <li>Skipping rest days</li>
+                                <li>Low protein intake</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.youtube.com/watch?v=Xn18f7l0EaU" target="_blank" class="plan-fs-yt">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        Watch Arnold Guide
+                    </a>
+                </div>
+
+                <div class="plan-schedule-card">
+                    <h3>Weekly Schedule</h3>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Monday & Thursday</div>
+                        <div class="day-name">Chest & Back</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Bench Press 4x8</span>
+                            <span class="ex-badge">Incline Bench 4x8</span>
+                            <span class="ex-badge">Pull-Ups 4x8</span>
+                            <span class="ex-badge">Deadlift 4x6</span>
+                            <span class="ex-badge">Seated Row 3x10</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Tuesday & Friday</div>
+                        <div class="day-name">Shoulders & Arms</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Overhead Press 4x8</span>
+                            <span class="ex-badge">Lateral Raises 4x12</span>
+                            <span class="ex-badge">Barbell Curl 4x10</span>
+                            <span class="ex-badge">Close Grip Bench 4x8</span>
+                            <span class="ex-badge">Hammer Curl 3x12</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item">
+                        <div class="day-time">Wednesday & Saturday</div>
+                        <div class="day-name">Legs & Abs</div>
+                        <div class="day-desc">
+                            <span class="ex-badge">Barbell Squat 5x6</span>
+                            <span class="ex-badge">Leg Press 4x10</span>
+                            <span class="ex-badge">Leg Curl 4x12</span>
+                            <span class="ex-badge">Calf Raises 5x20</span>
+                            <span class="ex-badge">Hanging Leg Raise 3x15</span>
+                        </div>
+                    </div>
+                    
+                    <div class="day-item rest-day">
+                        <div class="day-time">Sunday</div>
+                        <div class="day-name">Complete Rest</div>
+                        <div class="day-desc">Essential for recovery at this volume level. Sleep 8+ hours.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        var container = document.getElementById('feedContainer');
+        var sections = container.querySelectorAll('.plan-slide');
+        var progressBar = document.getElementById('progress-bar');
+        var counterEl = document.getElementById('plan-counter');
+
+        // Nav click handler for smooth scrolling to sections
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                var targetId = this.getAttribute('href').substring(1);
+                var targetElement = document.getElementById(targetId);
+                if(targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Build dot indicators in the side counter
+        sections.forEach(function(sec, i) {
+            var dot = document.createElement('div');
+            dot.style.cssText = 'width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.3);transition:all 0.3s;cursor:pointer;';
+            dot.addEventListener('click', function() {
+                sec.scrollIntoView({ behavior: 'smooth' });
+            });
+            counterEl.appendChild(dot);
+        });
+
+        var dots = counterEl.querySelectorAll('div');
+
+        // Intersection Observer for entrance animations and counter
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    var idx = Array.from(sections).indexOf(entry.target);
+
+                    // Highlight active dot
+                    dots.forEach(function(d) { d.style.background = 'rgba(255,255,255,0.3)'; d.style.width = '6px'; d.style.height = '6px'; });
+                    if (dots[idx]) { dots[idx].style.background = '#0ea5e9'; dots[idx].style.width = '8px'; dots[idx].style.height = '8px'; }
+
+                    // Stagger animate content children
+                    var info = entry.target.querySelector('.plan-info');
+                    var planCard = entry.target.querySelector('.plan-schedule-card');
+                    var intro = entry.target.querySelector('.intro-title');
+                    
+                    if (info) {
+                        Array.from(info.children).forEach(function(child, ci) {
+                            child.style.opacity = '0';
+                            child.style.transform = 'translateY(40px)';
+                            child.style.transition = 'opacity 0.7s ease ' + (ci * 0.15) + 's, transform 0.7s ease ' + (ci * 0.15) + 's';
+                            setTimeout(function() {
+                                child.style.opacity = '1';
+                                child.style.transform = 'translateY(0)';
+                            }, 50);
+                        });
+                    }
+                    if (planCard) {
+                        planCard.style.opacity = '0';
+                        planCard.style.transform = 'translateY(40px)';
+                        planCard.style.transition = 'opacity 0.7s ease 0.4s, transform 0.7s ease 0.4s';
+                        setTimeout(function() {
+                            planCard.style.opacity = '1';
+                            planCard.style.transform = 'translateY(0)';
+                        }, 50);
+                    }
+                    if (intro) {
+                        var wrapper = entry.target.querySelector('.plan-content-wrapper');
+                        Array.from(wrapper.children).forEach(function(child, ci) {
+                            child.style.opacity = '0';
+                            child.style.transform = 'translateY(40px)';
+                            child.style.transition = 'opacity 0.7s ease ' + (ci * 0.15) + 's, transform 0.7s ease ' + (ci * 0.15) + 's';
+                            setTimeout(function() {
+                                child.style.opacity = '1';
+                                child.style.transform = 'translateY(0)';
+                            }, 50);
+                        });
+                    }
+                }
+            });
+        }, { root: container, threshold: 0.5 });
+
+        sections.forEach(function(sec) { observer.observe(sec); });
+
+        // Scroll progress bar
+        container.addEventListener('scroll', function() {
+            var scrollTop = container.scrollTop;
+            var scrollHeight = container.scrollHeight - container.clientHeight;
+            var progress = (scrollTop / scrollHeight) * 100;
+            progressBar.style.width = progress + '%';
+        });
+    </script>
+</body>
+</html>

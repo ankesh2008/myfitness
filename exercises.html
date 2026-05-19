@@ -1,0 +1,652 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MaxFitness – Exercises Feed</title>
+<link href="exercises.css" rel="stylesheet"/>
+<link href="Max Fitness(Home).css" rel="stylesheet"/> <!-- For consistent fonts -->
+</head>
+<body class="feed-body">
+
+<!-- Scroll progress bar -->
+<div id="progress-bar" style="position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(to right,#0ea5e9,#38bdf8);z-index:9999;transition:width 0.1s;"></div>
+
+<!-- Exercise counter -->
+<div id="ex-counter" style="position:fixed;top:50%;right:30px;transform:translateY(-50%);z-index:1000;display:flex;flex-direction:column;align-items:center;gap:8px;"></div>
+
+<!-- Navbar -->
+<div class="feed-nav">
+<a class="logo" href="index.html" style="text-decoration:none; color: #fff;">/ max<span style="color: #0ea5e9;">fitness</span></a>
+<div class="nav-links" style="color: #fff;">
+<a href="exercises.html" style="text-decoration:none; color: #fff;">EXERCISES</a>
+<a href="diet.html" style="text-decoration:none; color: #fff;">DIET</a>
+<a href="supplements.html" style="text-decoration:none; color: #fff;">SUPPLEMENTS</a>
+</div>
+<a class="nav-btn" href="workout-plans.html" style="text-decoration:none;">PLANS</a>
+</div>
+<div class="feed-container" id="feedContainer">
+
+<div class="ex-fullscreen" style="background-image: url('images/barbell_bench_press.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Barbell Bench Press</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Pectorals · Triceps</span> <span class="ex-reps">💪 8–12 Reps</span> <span class="ex-sets">📅 4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="https://www.youtube.com/watch?v=rT7DgCr-3pg" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/incline_bench_press.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Incline Bench Press</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Upper Chest · Shoulders</span> <span class="ex-reps">💪 8–12 Reps</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="https://www.youtube.com/watch?v=8iPEnn-ltC8" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/decline_bench.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Decline Bench Press</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Lower Chest</span> <span class="ex-reps">💪 8–12 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="https://www.youtube.com/watch?v=LfyQBUKR8SE" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/pushups.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Push-Ups</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Chest · Core · Triceps</span> <span class="ex-reps">💪 15–20 Reps</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="https://www.youtube.com/watch?v=_l3ySVKYVJ8" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Chest Dips</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Lower Chest · Triceps</span> <span class="ex-reps">💪 10–15 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Cable Fly</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Inner Chest · Stretch</span> <span class="ex-reps">💪 12–15 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Dumbbell Fly</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Chest · Shoulders</span> <span class="ex-reps">💪 12–15 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/pullups.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Pull-Ups</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Lats · Biceps</span> <span class="ex-reps">💪 6–12 Reps</span> <span class="ex-sets">📅 4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="https://www.youtube.com/watch?v=eGo4IYlbE5g" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/deadlift.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Deadlift</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Full Posterior Chain</span> <span class="ex-reps">💪 4–6 Reps</span> <span class="ex-sets">📅 4–5 Sets</span>
+</div>
+<a class="ex-fs-yt" href="https://www.youtube.com/watch?v=op9kVnSso6Q" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/lat_pulldown.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Lat Pulldown</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Lats · Upper Back</span> <span class="ex-reps">💪 10–12 Reps</span> <span class="ex-sets">📅 4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1603287681836-b174ce5074c2?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Seated Cable Row</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Middle Back · Rhomboids</span> <span class="ex-reps">💪 10–12 Reps</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">T-Bar Row</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Mid Back · Lats</span> <span class="ex-reps">💪 8–10 Reps</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1538805060514-97d9cc17730c?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Dumbbell Row</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Lats · Core</span> <span class="ex-reps">💪 10–12 Reps/side</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Barbell Shrug</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Traps · Upper Back</span> <span class="ex-reps">💪 12–15 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/barbell_squat.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Barbell Squat</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Quads · Glutes · Hamstrings</span> <span class="ex-reps">💪 6–10 Reps</span> <span class="ex-sets">📅 4–5 Sets</span>
+</div>
+<a class="ex-fs-yt" href="https://www.youtube.com/watch?v=ultWZbUMPL8" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Lunges</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Quads · Glutes · Balance</span> <span class="ex-reps">💪 12 Reps/leg</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/leg_press.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Leg Press</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Quads · Glutes</span> <span class="ex-reps">💪 10–15 Reps</span> <span class="ex-sets">📅 4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Leg Curl</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Hamstrings</span> <span class="ex-reps">💪 12–15 Reps</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/calf_raises.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Calf Raises</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Calves</span> <span class="ex-reps">💪 15–20 Reps</span> <span class="ex-sets">📅 4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Leg Extension</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Quads</span> <span class="ex-reps">💪 12–15 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/romanian_deadlift.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Romanian Deadlift</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Glutes · Hamstrings</span> <span class="ex-reps">💪 8–10 Reps</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Barbell Bicep Curl</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Biceps</span> <span class="ex-reps">💪 8–12 Reps</span> <span class="ex-sets">📅 4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="https://www.youtube.com/watch?v=ykJmrZ5v0Oo" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Hammer Curl</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Biceps · Brachialis</span> <span class="ex-reps">💪 10–12 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/tricep_dips.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Tricep Dips</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Triceps (Long Head)</span> <span class="ex-reps">💪 8–15 Reps</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Close Grip Bench Press</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Triceps · Inner Chest</span> <span class="ex-reps">💪 8–10 Reps</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1603287681836-b174ce5074c2?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Tricep Pushdown</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Triceps (Lateral Head)</span> <span class="ex-reps">💪 12–15 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Overhead Extension</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Triceps (Long Head)</span> <span class="ex-reps">💪 12 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1538805060514-97d9cc17730c?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Concentration Curl</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Biceps (Peak)</span> <span class="ex-reps">💪 12 Reps/side</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('images/overhead_press.png');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Overhead Press (OHP)</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">All Deltoid Heads · Traps</span> <span class="ex-reps">💪 6–10 Reps</span> <span class="ex-sets">📅 4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="https://www.youtube.com/watch?v=qEwKCR5JCog" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1599058917212-d750089bc07e?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Lateral Raise</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Lateral Deltoid</span> <span class="ex-reps">💪 12–15 Reps</span> <span class="ex-sets">📅 4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Front Raise</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Front Deltoid</span> <span class="ex-reps">💪 12 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Rear Delt Fly</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Rear Deltoid · Upper Back</span> <span class="ex-reps">💪 15 Reps</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Wrist Curl</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Flexors</span> <span class="ex-reps">💪 15–20 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1434682881908-b43d0467b798?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Reverse Curl</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Extensors · Brachioradialis</span> <span class="ex-reps">💪 12 Reps</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Farmer's Walk</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Grip · Full Forearm</span> <span class="ex-reps">💪 20–30 metres</span> <span class="ex-sets">📅 4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Crunches</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Upper Abs</span> <span class="ex-reps">💪 15–25 Reps</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Hanging Leg Raise</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Full Core · Hip Flexors</span> <span class="ex-reps">💪 10–15 Reps</span> <span class="ex-sets">📅 3–4 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Plank</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Full Core · Stability</span> <span class="ex-reps">💪 30–60 sec hold</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1526506159807-6c00270b2ae6?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Russian Twist</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Obliques · Lateral Core</span> <span class="ex-reps">💪 20 Reps (10/side)</span> <span class="ex-sets">📅 3 Sets</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Running / Treadmill</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Heart · Legs</span> <span class="ex-reps">💪 20–45 min</span> <span class="ex-sets">📅 3–4x/week</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1603287681836-b174ce5074c2?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">HIIT Training</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Full Body · Fat Burning</span> <span class="ex-reps">💪 20s on / 10s off</span> <span class="ex-sets">📅 8 Rounds</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Cycling / Bike</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Heart · Low Impact</span> <span class="ex-reps">💪 30–60 min</span> <span class="ex-sets">📅 2–4x/week</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+<div class="ex-fullscreen" style="background-image: url('https://images.unsplash.com/photo-1538805060514-97d9cc17730c?q=80&amp;w=1920&amp;auto=format&amp;fit=crop');">
+<div class="ex-overlay"></div>
+<div class="ex-content-wrapper">
+<h2 class="ex-fs-name">Jump Rope / Skipping</h2>
+<div class="ex-fs-meta">
+<span class="ex-muscle-badge">Full Body · Coordination</span> <span class="ex-reps">💪 10–15 min</span> <span class="ex-sets">📅 Daily</span>
+</div>
+<a class="ex-fs-yt" href="#" target="_blank">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+                    Watch Tutorial
+                </a>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+    var container = document.getElementById('feedContainer');
+    var sections = container.querySelectorAll('.ex-fullscreen');
+    var progressBar = document.getElementById('progress-bar');
+    var counterEl = document.getElementById('ex-counter');
+    var total = sections.length;
+
+    // Build dot indicators in the side counter
+    sections.forEach(function(sec, i) {
+        var dot = document.createElement('div');
+        dot.style.cssText = 'width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.3);transition:all 0.3s;cursor:pointer;';
+        dot.addEventListener('click', function() {
+            sec.scrollIntoView({ behavior: 'smooth' });
+        });
+        counterEl.appendChild(dot);
+    });
+
+    var dots = counterEl.querySelectorAll('div');
+
+    // Intersection Observer for entrance animations and counter
+    var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+                var idx = Array.from(sections).indexOf(entry.target);
+
+                // Highlight active dot
+                dots.forEach(function(d) { d.style.background = 'rgba(255,255,255,0.3)'; d.style.width = '6px'; d.style.height = '6px'; });
+                if (dots[idx]) { dots[idx].style.background = '#0ea5e9'; dots[idx].style.width = '8px'; dots[idx].style.height = '8px'; }
+
+                // Stagger animate content children
+                var content = entry.target.querySelector('.ex-content-wrapper');
+                if (content) {
+                    var children = content.children;
+                    Array.from(children).forEach(function(child, ci) {
+                        child.style.opacity = '0';
+                        child.style.transform = 'translateY(40px)';
+                        child.style.transition = 'opacity 0.7s ease ' + (ci * 0.15) + 's, transform 0.7s ease ' + (ci * 0.15) + 's';
+                        setTimeout(function() {
+                            child.style.opacity = '1';
+                            child.style.transform = 'translateY(0)';
+                        }, 50);
+                    });
+                }
+            }
+        });
+    }, { root: container, threshold: 0.5 });
+
+    sections.forEach(function(sec) { observer.observe(sec); });
+
+    // Scroll progress bar
+    container.addEventListener('scroll', function() {
+        var scrollTop = container.scrollTop;
+        var scrollHeight = container.scrollHeight - container.clientHeight;
+        var progress = (scrollTop / scrollHeight) * 100;
+        progressBar.style.width = progress + '%';
+    });
+</script>
+</body>
+</html>

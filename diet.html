@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diet Plans – MaxFitness</title>
+    <link rel="stylesheet" href="diet.css">
+    <link rel="stylesheet" href="Max Fitness(Home).css">
+</head>
+<body class="feed-body">
+
+    <!-- Scroll progress bar -->
+    <div id="progress-bar" style="position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(to right,#0ea5e9,#38bdf8);z-index:9999;transition:width 0.1s;"></div>
+
+    <!-- Diet counter -->
+    <div id="diet-counter" style="position:fixed;top:50%;right:30px;transform:translateY(-50%);z-index:1000;display:flex;flex-direction:column;align-items:center;gap:8px;"></div>
+
+    <!-- Navbar -->
+    <div class="feed-nav">
+        <a href="index.html" class="logo">/ max<span>fitness</span></a>
+        <div class="nav-links">
+            <a href="exercises.html">EXERCISES</a>
+            <a href="diet.html" class="active">DIET</a>
+            <a href="supplements.html">SUPPLEMENTS</a>
+        </div>
+        <a href="workout-plans.html" class="nav-btn">PLANS</a>
+    </div>
+
+    <div class="feed-container" id="feedContainer">
+
+        <!-- INTRO SLIDE -->
+        <div class="diet-slide intro-slide" style="background-image: url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1920&auto=format&fit=crop');">
+            <div class="diet-overlay"></div>
+            <div class="diet-content-wrapper">
+                <h1 class="intro-title">NUTRITION <span>IS KING</span></h1>
+                <p class="intro-desc">Abs are made in the kitchen. Select the diet plan that matches your current goal and lifestyle. Swipe down to explore all plans.</p>
+                <div class="diet-selector">
+                    <a href="#bulking" class="diet-btn">🔥 Bulking Plan</a>
+                    <a href="#cutting" class="diet-btn">✂️ Cutting Plan</a>
+                    <a href="#vegetarian" class="diet-btn">🌿 Vegetarian Plan</a>
+                    <a href="#nonveg" class="diet-btn">🥩 Non-Veg Plan</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- BULKING SLIDE -->
+        <div id="bulking" class="diet-slide" style="background-image: url('https://images.unsplash.com/photo-1606854428728-5fe3eea23475?q=80&w=1920&auto=format&fit=crop');">
+            <div class="diet-overlay"></div>
+            <div class="diet-content-wrapper">
+                <div class="diet-info">
+                    <h2 class="diet-fs-name">BULKING DIET</h2>
+                    <p class="diet-fs-desc">High-calorie, high-protein diet designed to build maximum muscle mass while minimizing fat gain. Caloric surplus of 300–500 kcal above maintenance required.</p>
+                    
+                    <div class="diet-fs-meta">
+                        <span>🔥 3200+ Calories</span>
+                        <span>🥩 200g Protein</span>
+                        <span>🍚 400g Carbs</span>
+                    </div>
+
+                    <div class="diet-eat-avoid">
+                        <div class="eat-box">
+                            <h4>What to Eat</h4>
+                            <ul>
+                                <li>Whole eggs and full-fat dairy</li>
+                                <li>Oats, brown rice, and complex carbs</li>
+                                <li>Chicken, fish, and lean meats</li>
+                                <li>Peanut butter, nuts, and seeds</li>
+                            </ul>
+                        </div>
+                        <div class="avoid-box">
+                            <h4>What to Avoid</h4>
+                            <ul>
+                                <li>Empty sugar calories (sodas, candies)</li>
+                                <li>Excessively deep-fried junk food</li>
+                                <li>Skipping meals</li>
+                                <li>Alcohol (inhibits muscle growth)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.youtube.com/watch?v=0h0D_ZInbHI" target="_blank" class="diet-fs-yt">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        Watch Bulking Guide
+                    </a>
+                </div>
+
+                <div class="diet-plan-card">
+                    <h3>Diet Plan Schedule</h3>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 1 · 7:00 AM</div>
+                        <div class="meal-name">Power Breakfast</div>
+                        <div class="meal-desc">6 whole eggs scrambled + 1 cup oats with banana + 1 glass full-fat milk + 5 almonds</div>
+                        <div class="meal-macros">~750 kcal | 48g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 2 · 10:00 AM</div>
+                        <div class="meal-name">Mass Snack</div>
+                        <div class="meal-desc">Peanut butter sandwich (2 bread slices) + 1 banana + 1 glass milk</div>
+                        <div class="meal-macros">~550 kcal | 20g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 3 · 1:00 PM</div>
+                        <div class="meal-name">Muscle Lunch</div>
+                        <div class="meal-desc">200g chicken breast + 2 cups brown rice + dal + mixed veggies</div>
+                        <div class="meal-macros">~850 kcal | 65g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 4 · 4:30 PM</div>
+                        <div class="meal-name">Pre-Workout</div>
+                        <div class="meal-desc">1 banana + 4 rice cakes + whey protein shake + black coffee</div>
+                        <div class="meal-macros">~450 kcal | 35g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 5 · 8:30 PM</div>
+                        <div class="meal-name">Dinner</div>
+                        <div class="meal-desc">200g paneer or 2 chicken thighs + 2 chapati + sabzi + 1 cup curd</div>
+                        <div class="meal-macros">~700 kcal | 50g P</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CUTTING SLIDE -->
+        <div id="cutting" class="diet-slide" style="background-image: url('https://images.unsplash.com/photo-1498837167922-41cfa6f3002d?q=80&w=1920&auto=format&fit=crop');">
+            <div class="diet-overlay"></div>
+            <div class="diet-content-wrapper">
+                <div class="diet-info">
+                    <h2 class="diet-fs-name">CUTTING DIET</h2>
+                    <p class="diet-fs-desc">Calorie-deficit diet to burn fat while preserving maximum muscle mass. Moderate protein, lower carbs, controlled fat. Deficit of 300–500 kcal below maintenance.</p>
+                    
+                    <div class="diet-fs-meta">
+                        <span>🔥 1800-2000 Calories</span>
+                        <span>🥩 200g Protein</span>
+                        <span>🥗 150g Carbs</span>
+                    </div>
+
+                    <div class="diet-eat-avoid">
+                        <div class="eat-box">
+                            <h4>What to Eat</h4>
+                            <ul>
+                                <li>Lean meats (chicken breast, fish)</li>
+                                <li>High-volume greens (spinach, broccoli)</li>
+                                <li>Egg whites and low-fat dairy</li>
+                                <li>Berries and low-GI fruits</li>
+                            </ul>
+                        </div>
+                        <div class="avoid-box">
+                            <h4>What to Avoid</h4>
+                            <ul>
+                                <li>Liquid calories (juices, sweet teas)</li>
+                                <li>High-fat dairy and cheese</li>
+                                <li>Refined carbs (white bread, pasta)</li>
+                                <li>Added sugars and sweets</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.youtube.com/watch?v=kYxUerWz_t0" target="_blank" class="diet-fs-yt">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        Watch Cutting Guide
+                    </a>
+                </div>
+
+                <div class="diet-plan-card">
+                    <h3>Diet Plan Schedule</h3>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 1 · 7:00 AM</div>
+                        <div class="meal-name">Lean Start</div>
+                        <div class="meal-desc">4 egg whites + 1 whole egg + 1 slice multigrain toast + black coffee</div>
+                        <div class="meal-macros">~320 kcal | 28g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 2 · 10:30 AM</div>
+                        <div class="meal-name">Protein Snack</div>
+                        <div class="meal-desc">Greek yogurt (150g, low fat) + 10 almonds + green tea</div>
+                        <div class="meal-macros">~200 kcal | 18g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 3 · 1:00 PM</div>
+                        <div class="meal-name">Lean Lunch</div>
+                        <div class="meal-desc">200g grilled chicken breast + 1/2 cup brown rice + large mixed salad</div>
+                        <div class="meal-macros">~500 kcal | 55g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 4 · 4:30 PM</div>
+                        <div class="meal-name">Pre-Workout</div>
+                        <div class="meal-desc">1 small apple + whey protein shake + black coffee (no sugar)</div>
+                        <div class="meal-macros">~220 kcal | 28g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 5 · 8:00 PM</div>
+                        <div class="meal-name">Clean Dinner</div>
+                        <div class="meal-desc">150g fish or chicken + sautéed broccoli/spinach + 1 chapati</div>
+                        <div class="meal-macros">~420 kcal | 45g P</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- VEGETARIAN SLIDE -->
+        <div id="vegetarian" class="diet-slide" style="background-image: url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1920&auto=format&fit=crop');">
+            <div class="diet-overlay"></div>
+            <div class="diet-content-wrapper">
+                <div class="diet-info">
+                    <h2 class="diet-fs-name">VEG DIET</h2>
+                    <p class="diet-fs-desc">Complete plant-based and dairy-based protein sources for muscle building and fat loss. All meals are 100% vegetarian with no meat or fish.</p>
+                    
+                    <div class="diet-fs-meta">
+                        <span>🔥 2500 Calories</span>
+                        <span>🌿 150g Protein</span>
+                        <span>🍚 300g Carbs</span>
+                    </div>
+
+                    <div class="diet-eat-avoid">
+                        <div class="eat-box">
+                            <h4>What to Eat</h4>
+                            <ul>
+                                <li>Soya chunks (highest plant protein)</li>
+                                <li>Paneer, curd, and whey protein</li>
+                                <li>Lentils (Moong/Masoor dal) and legumes</li>
+                                <li>Almonds, chia seeds, and peanut butter</li>
+                            </ul>
+                        </div>
+                        <div class="avoid-box">
+                            <h4>What to Avoid</h4>
+                            <ul>
+                                <li>Processed vegan junk foods</li>
+                                <li>Excessive oil in vegetable curries</li>
+                                <li>Refined carbohydrates</li>
+                                <li>Relying solely on carbs for calories</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.youtube.com/watch?v=J3mK5m7pW_I" target="_blank" class="diet-fs-yt">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        Watch Vegetarian Guide
+                    </a>
+                </div>
+
+                <div class="diet-plan-card">
+                    <h3>Diet Plan Schedule</h3>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 1 · 7:00 AM</div>
+                        <div class="meal-name">Veg Power Start</div>
+                        <div class="meal-desc">1 cup oats with milk + 1 scoop whey + 1 banana + soaked almonds</div>
+                        <div class="meal-macros">~620 kcal | 35g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 2 · 10:00 AM</div>
+                        <div class="meal-name">Curd & Fruit</div>
+                        <div class="meal-desc">1 cup thick curd (Greek-style) + 1 handful mixed fruits + flaxseed</div>
+                        <div class="meal-macros">~280 kcal | 15g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 3 · 1:00 PM</div>
+                        <div class="meal-name">Dal-Rice Meal</div>
+                        <div class="meal-desc">1.5 cup brown rice + 1 cup moong dal + 100g paneer sabzi + salad</div>
+                        <div class="meal-macros">~700 kcal | 42g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 4 · 4:30 PM</div>
+                        <div class="meal-name">Pre-Workout</div>
+                        <div class="meal-desc">2 whole wheat bread slices with peanut butter + black coffee</div>
+                        <div class="meal-macros">~380 kcal | 14g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 5 · 8:30 PM</div>
+                        <div class="meal-name">Soya/Paneer Dinner</div>
+                        <div class="meal-desc">50g Soya chunks curry OR 150g paneer + 2 chapati + sabzi</div>
+                        <div class="meal-macros">~580 kcal | 35g P</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- NON-VEG SLIDE -->
+        <div id="nonveg" class="diet-slide" style="background-image: url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1920&auto=format&fit=crop');">
+            <div class="diet-overlay"></div>
+            <div class="diet-content-wrapper">
+                <div class="diet-info">
+                    <h2 class="diet-fs-name">NON-VEG DIET</h2>
+                    <p class="diet-fs-desc">Highest bioavailable protein from animal sources. Chicken, eggs, fish, and red meat provide complete amino acid profiles ideal for muscle building and recovery.</p>
+                    
+                    <div class="diet-fs-meta">
+                        <span>🔥 2800 Calories</span>
+                        <span>🥩 220g Protein</span>
+                        <span>🍚 280g Carbs</span>
+                    </div>
+
+                    <div class="diet-eat-avoid">
+                        <div class="eat-box">
+                            <h4>What to Eat</h4>
+                            <ul>
+                                <li>Chicken breast and lean cuts</li>
+                                <li>Eggs (complete protein source)</li>
+                                <li>Salmon and omega-rich fish</li>
+                                <li>Lean red meat (1-2x per week)</li>
+                            </ul>
+                        </div>
+                        <div class="avoid-box">
+                            <h4>What to Avoid</h4>
+                            <ul>
+                                <li>Processed meats (sausages, bacon)</li>
+                                <li>Deep fried chicken / fast food</li>
+                                <li>Excessive saturated fats</li>
+                                <li>Charred/burnt meats</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="https://www.youtube.com/watch?v=0h0D_ZInbHI" target="_blank" class="diet-fs-yt">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        Watch Non-Veg Guide
+                    </a>
+                </div>
+
+                <div class="diet-plan-card">
+                    <h3>Diet Plan Schedule</h3>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 1 · 7:00 AM</div>
+                        <div class="meal-name">Egg Powerhouse</div>
+                        <div class="meal-desc">5 whole eggs omelette + 2 whole wheat toast + 1 fruit</div>
+                        <div class="meal-macros">~580 kcal | 45g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 2 · 10:00 AM</div>
+                        <div class="meal-name">Chicken Salad Snack</div>
+                        <div class="meal-desc">100g boiled chicken breast + cucumber-tomato salad + 1 orange</div>
+                        <div class="meal-macros">~280 kcal | 28g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 3 · 1:00 PM</div>
+                        <div class="meal-name">Chicken Rice Bowl</div>
+                        <div class="meal-desc">250g chicken breast (grilled) + 1.5 cup brown rice + dal + green salad</div>
+                        <div class="meal-macros">~800 kcal | 70g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 4 · 4:30 PM</div>
+                        <div class="meal-name">Pre-Workout</div>
+                        <div class="meal-desc">2 boiled eggs + 1 banana + black coffee</div>
+                        <div class="meal-macros">~280 kcal | 16g P</div>
+                    </div>
+                    
+                    <div class="meal-item">
+                        <div class="meal-time">Meal 5 · 8:30 PM</div>
+                        <div class="meal-name">Fish/Meat Dinner</div>
+                        <div class="meal-desc">200g salmon or 150g mutton + 2 roti + cooked vegetables</div>
+                        <div class="meal-macros">~600 kcal | 50g P</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        var container = document.getElementById('feedContainer');
+        var sections = container.querySelectorAll('.diet-slide');
+        var progressBar = document.getElementById('progress-bar');
+        var counterEl = document.getElementById('diet-counter');
+
+        // Nav click handler for smooth scrolling to sections
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                var targetId = this.getAttribute('href').substring(1);
+                var targetElement = document.getElementById(targetId);
+                if(targetElement) {
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Build dot indicators in the side counter
+        sections.forEach(function(sec, i) {
+            var dot = document.createElement('div');
+            dot.style.cssText = 'width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.3);transition:all 0.3s;cursor:pointer;';
+            dot.addEventListener('click', function() {
+                sec.scrollIntoView({ behavior: 'smooth' });
+            });
+            counterEl.appendChild(dot);
+        });
+
+        var dots = counterEl.querySelectorAll('div');
+
+        // Intersection Observer for entrance animations and counter
+        var observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    var idx = Array.from(sections).indexOf(entry.target);
+
+                    // Highlight active dot
+                    dots.forEach(function(d) { d.style.background = 'rgba(255,255,255,0.3)'; d.style.width = '6px'; d.style.height = '6px'; });
+                    if (dots[idx]) { dots[idx].style.background = '#0ea5e9'; dots[idx].style.width = '8px'; dots[idx].style.height = '8px'; }
+
+                    // Stagger animate content children
+                    var info = entry.target.querySelector('.diet-info');
+                    var plan = entry.target.querySelector('.diet-plan-card');
+                    var intro = entry.target.querySelector('.intro-title');
+                    
+                    if (info) {
+                        Array.from(info.children).forEach(function(child, ci) {
+                            child.style.opacity = '0';
+                            child.style.transform = 'translateY(40px)';
+                            child.style.transition = 'opacity 0.7s ease ' + (ci * 0.15) + 's, transform 0.7s ease ' + (ci * 0.15) + 's';
+                            setTimeout(function() {
+                                child.style.opacity = '1';
+                                child.style.transform = 'translateY(0)';
+                            }, 50);
+                        });
+                    }
+                    if (plan) {
+                        plan.style.opacity = '0';
+                        plan.style.transform = 'translateY(40px)';
+                        plan.style.transition = 'opacity 0.7s ease 0.4s, transform 0.7s ease 0.4s';
+                        setTimeout(function() {
+                            plan.style.opacity = '1';
+                            plan.style.transform = 'translateY(0)';
+                        }, 50);
+                    }
+                    if (intro) {
+                        var wrapper = entry.target.querySelector('.diet-content-wrapper');
+                        Array.from(wrapper.children).forEach(function(child, ci) {
+                            child.style.opacity = '0';
+                            child.style.transform = 'translateY(40px)';
+                            child.style.transition = 'opacity 0.7s ease ' + (ci * 0.15) + 's, transform 0.7s ease ' + (ci * 0.15) + 's';
+                            setTimeout(function() {
+                                child.style.opacity = '1';
+                                child.style.transform = 'translateY(0)';
+                            }, 50);
+                        });
+                    }
+                }
+            });
+        }, { root: container, threshold: 0.5 });
+
+        sections.forEach(function(sec) { observer.observe(sec); });
+
+        // Scroll progress bar
+        container.addEventListener('scroll', function() {
+            var scrollTop = container.scrollTop;
+            var scrollHeight = container.scrollHeight - container.clientHeight;
+            var progress = (scrollTop / scrollHeight) * 100;
+            progressBar.style.width = progress + '%';
+        });
+    </script>
+</body>
+</html>
